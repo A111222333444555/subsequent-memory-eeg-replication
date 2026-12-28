@@ -1,0 +1,65 @@
+[
+ {
+  "sub": "LTP457",
+  "n_trials": 144,
+  "n_recalled": 92,
+  "n_good": 97,
+  "n_drop": 6,
+  "D_theta": 0.19082970281262923,
+  "D_alpha": 0.037709431828854376
+ },
+ {
+  "sub": "LTP479",
+  "n_trials": 150,
+  "n_recalled": 120,
+  "n_good": 102,
+  "n_drop": 0,
+  "D_theta": 0.14459365782262978,
+  "D_alpha": -0.2544102528403258
+ },
+ {
+  "sub": "LTP484",
+  "n_trials": 149,
+  "n_recalled": 126,
+  "n_good": 96,
+  "n_drop": 1,
+  "D_theta": 0.3048164114240851,
+  "D_alpha": 0.41294918096520616
+ },
+ {
+  "sub": "LTP488",
+  "n_trials": 143,
+  "n_recalled": 98,
+  "n_good": 83,
+  "n_drop": 7,
+  "D_theta": -0.3575940072313936,
+  "D_alpha": -0.6227272591114884
+ },
+ {
+  "sub": "LTP491",
+  "n_trials": 136,
+  "n_recalled": 105,
+  "n_good": 93,
+  "n_drop": 14,
+  "D_theta": 0.52708841304685,
+  "D_alpha": 0.3888644620273061
+ },
+ {
+  "sub": "LTP494",
+  "n_trials": 139,
+  "n_recalled": 100,
+  "n_good": 97,
+  "n_drop": 11,
+  "D_theta": 0.08300327716499573,
+  "D_alpha": -0.1605456153413909
+ },
+ {
+  "sub": "LTP500",
+  "n_trials": 149,
+  "n_recalled": 86,
+  "n_good": 100,
+  "n_drop": 1,
+  "D_theta": 0.2693698695968016,
+  "D_alpha": 0.3709308988230741
+ }
+]
