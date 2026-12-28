@@ -1,0 +1,4 @@
+import os,json,numpy as np
+from scipy import stats
+from _config import DATA_DIR
+a=json.load(open(os.path.join(DATA_DIR,'004706_window_sensitivity.json'))); v=[z for z in a if 'D_theta' in z]; print(len(a),len(v),[z['sub'] for z in a if z.get('excluded')]); x=[z['D_theta'] for z in v]; y=[z['D_alpha'] for z in v]; print('valid theta',np.mean(x),stats.ttest_1samp(x,0,alternative='greater').pvalue,'alpha',np.mean(y),stats.ttest_1samp(y,0,alternative='less').pvalue); xx=[z['D_theta'] for z in a if 'D_theta' in z]; yy=[z['D_alpha'] for z in a if 'D_alpha' in z]; print('all with D n',len(xx),'theta p',stats.ttest_1samp(xx,0,alternative='greater').pvalue,'alpha p',stats.ttest_1samp(yy,0,alternative='less').pvalue)

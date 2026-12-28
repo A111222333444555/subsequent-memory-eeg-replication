@@ -1,0 +1,5 @@
+import os,pandas as pd,json,numpy as np
+from _config import DATA_DIR
+csvp=os.path.join(DATA_DIR,'full230_results.csv'); d=pd.read_csv(csvp); print('csv',d.shape,d.columns.tolist()); print('has D_theta',d.D_theta.notna().sum(),'error',d.error.notna().sum() if 'error' in d.columns else None); print('excluded',d.get('excluded').sum() if 'excluded' in d.columns else None); print(d[d.D_theta.isna()].to_string()[:2000])
+rows=[json.loads(x) for x in open(os.path.join(DATA_DIR,'full230_rows.jsonl'),encoding='utf-8') if x.strip()]; print('json rows',len(rows)); print('has D',sum('D_theta' in r for r in rows),'err',sum('error' in r for r in rows),'excluded',sum(r.get('excluded',False) for r in rows)); from collections import Counter; print(Counter(r.get('sub') for r in rows).most_common(3))
+print('sub duplicates',d['sub'].duplicated().sum()); print('missing sample words?')

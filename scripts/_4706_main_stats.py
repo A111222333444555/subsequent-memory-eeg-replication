@@ -1,0 +1,7 @@
+import os,json,numpy as np,pandas as pd
+from scipy import stats
+from _config import DATA_DIR
+f=os.path.join(DATA_DIR,'004706_results.jsonl'); rows=[json.loads(x) for x in open(f,encoding='utf-8') if x.strip()]; v=pd.DataFrame([r for r in rows if 'D_theta' in r]); print('rows',len(rows),'valid',len(v),'excl',sum(r.get('excluded',False) for r in rows)); print('excl',[(r['sub'],r.get('n_bad'),r.get('reason')) for r in rows if r.get('excluded')]); print(v[['n_trials','n_recalled','n_bad','n_drop']].describe().round(2).to_string()); print('sum trials',v.n_trials.sum(),'recalled',v.n_recalled.sum(),'rate',round(v.n_recalled.sum()/v.n_trials.sum(),3))
+for b in ['theta','alpha']:
+ x=v['D_'+b].values; n=len(x); se=x.std(ddof=1)/np.sqrt(n); ci=stats.t.interval(.95,n-1,loc=x.mean(),scale=se); alt=stats.ttest_1samp(x,0,alternative='greater' if b=='theta' else 'less'); two=stats.ttest_1samp(x,0); print('\n',b,'n',n,'mean',round(float(x.mean()),4),'sd',round(float(x.std(ddof=1)),4),'se',round(float(se),4),'dz',round(float(x.mean()/x.std(ddof=1)),4),'CI',tuple(round(float(q),4) for q in ci),'one-sided p',alt.pvalue,'t',alt.statistic,'two p',two.pvalue); print('pos',int((x>0).sum()),'neg',int((x<0).sum()))
+print('\nmeans raw theta',round(v.meanR_theta.mean(),4),round(v.meanN_theta.mean(),4),'alpha',round(v.meanR_alpha.mean(),4),round(v.meanN_alpha.mean(),4))
