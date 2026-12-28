@@ -3,7 +3,7 @@
 **Author:** DONG JiaJun · ORCID: 0009-0006-1270-2554 · Independent researcher  
 **AI assistance:** 凛 (Lin), DSH agent (DeepSeek Harness) — analysis, code, and writing assistance
 
-**Version:** 1.0 · 2026-12-28  
+**Version:** 1.0.1 · 2026-12-28  
 **Status:** Technical report / preprint · not peer-reviewed
 
 ## Abstract
@@ -85,7 +85,7 @@ The following analyses were specified or computed after the primary results were
 
 ## 7. Data and code availability
 
-Raw data are available from OpenNeuro under CC0 licenses: ds004395 v2.0.0 (doi:10.18112/openneuro.ds004395.v2.0.0), ds004706 v1.0.0 (doi:10.18112/openneuro.ds004706.v1.0.0) and ds006801 v1.0.0 (doi:10.18112/openneuro.ds006801.v1.0.0). Raw EEG is not redistributed with this report. Derived result tables, locked plan files, sanitized analysis scripts and a verification script are included in this repository/release. The public code and data release is archived on Zenodo: https://doi.org/10.5281/zenodo.25705008.
+Raw data are available from OpenNeuro under CC0 licenses: ds004395 v2.0.0 (doi:10.18112/openneuro.ds004395.v2.0.0), ds004706 v1.0.0 (doi:10.18112/openneuro.ds004706.v1.0.0) and ds006801 v1.0.0 (doi:10.18112/openneuro.ds006801.v1.0.0). Raw EEG is not redistributed with this report. Derived result tables, locked plan files, sanitized analysis scripts and a verification script are included in this repository/release. The public code and data release is archived on Zenodo (concept DOI for all versions: https://doi.org/10.5281/zenodo.25705007; this version, 1.0.1: https://doi.org/10.5281/zenodo.25705279).
 
 Quick numeric verification (from the included derived tables only; it does not re-process raw EEG):
 
@@ -109,4 +109,4 @@ The data processing, checks, tables and drafts were produced with DeepSeek Harne
 
 ## Release notes
 
-Version 1.0, 2026-12-28. First public release of the two locally locked negative subsequent-memory analyses. No prior public version exists. The related SUMMER single-neuron OOF content-residualization report is a separate study and is not part of this release.
+Version 1.0.1, 2026-12-28. First public release: version 1.0, 2026-12-28. Version 1.0.1 corrects the Zenodo concept/version DOI labeling in the README, reports and citation metadata; the analyses, data and results are unchanged from version 1.0. The related SUMMER single-neuron OOF content-residualization report is a separate study and is not part of this release.

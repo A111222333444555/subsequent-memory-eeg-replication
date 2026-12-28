@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "If you use this release, please cite it as below."
 type: report
 title: "Encoding-related theta and alpha subsequent-memory effects in two public EEG datasets: a locally locked conceptual replication with null primary results"
-version: "1.0"
+version: "1.0.1"
 date-released: "2026-12-28"
 license: CC-BY-4.0
 repository-code: "https://github.com/A111222333444555/subsequent-memory-eeg-replication"
-url: "https://doi.org/10.5281/zenodo.25705008"
-doi: "10.5281/zenodo.25705008"
+url: "https://doi.org/10.5281/zenodo.25705007"
+doi: "10.5281/zenodo.25705279"
 authors:
   - family-names: DONG
     given-names: JiaJun

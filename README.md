@@ -2,7 +2,7 @@
 
 **Locally locked conceptual replication · null primary results · technical report / preprint**
 
-**Version 1.0 · 2026-12-28**  
+**Version 1.0.1 · 2026-12-28**  
 **Status:** Not peer-reviewed.
 
 **Author:** DONG JiaJun · ORCID: 0009-0006-1270-2554 · Independent researcher  
@@ -88,10 +88,12 @@ This verifies the reported primary p values from the included derived tables; it
 ## Links and citation
 
 - GitHub repository: https://github.com/A111222333444555/subsequent-memory-eeg-replication
-- Zenodo archive (this version and all versions): https://doi.org/10.5281/zenodo.25705008
-- Recommended citation: DONG JiaJun & Lin (DSH agent) (2026). *Encoding-related theta and alpha subsequent-memory effects in two public EEG datasets: a locally locked conceptual replication with null primary results* (Version 1.0) [Technical report]. Zenodo. https://doi.org/10.5281/zenodo.25705008
+- Zenodo concept DOI (all versions): https://doi.org/10.5281/zenodo.25705007
+- This version (1.0.1): https://doi.org/10.5281/zenodo.25705279
+- Recommended citation: DONG JiaJun & Lin (DSH agent) (2026). *Encoding-related theta and alpha subsequent-memory effects in two public EEG datasets: a locally locked conceptual replication with null primary results* (Version 1.0.1) [Technical report]. Zenodo. https://doi.org/10.5281/zenodo.25705279
 - Machine-readable citation metadata: [CITATION.cff](CITATION.cff).
 
 ## Release history
 
 - **1.0 (2026-12-28):** first public release of both analyses together with locked plan records, deviations, sanitised scripts and derived data.
+- **1.0.1 (2026-12-28):** corrected the Zenodo concept/version DOI labeling in the README, reports and citation metadata. No analysis, data or result changes.

@@ -1,6 +1,6 @@
 # Deviations, corrections and provenance notes
 
-Release 1.0 · 2026-12-28
+Release 1.0.1 · 2026-12-28
 
 This file documents changes to the analysis plans and corrections made before or after the respective outcome locks. The original working documents are included unchanged in `locked_plan/`. Their Chinese wording sometimes calls the locally hash-locked plans "预注册" (preregistration); in this public release the plans are described as **locally locked analysis plans**, because they were not deposited in a public registry and have no independent timestamp.
 
@@ -50,5 +50,6 @@ This file documents changes to the analysis plans and corrections made before or
 - The reproduction scripts were copied from the working analysis directory with machine-specific absolute paths replaced by package-relative paths and a configurable cache directory (`MEMORY_EEG_CACHE`; see `REPRODUCING.md`). Analysis formulas and thresholds were not changed. One pandas accessor bug in a diagnostic script (`d.sub` → `d['sub']`) was fixed so the public check script runs.
 - Two derived input lists and their behaviour-summary JSONs (PEERS event/session metadata) were added to `data/` so the public scripts can start from the documented lists rather than from private workspace paths.
 - The report contains no machine-local paths, personal contact details or unrelated private information. Raw EEG is not redistributed. The license and citation metadata were added for the public release.
+- **Version 1.0.1 (2026-12-28)** corrects the Zenodo concept/version DOI labels in the README, reports and citation metadata (concept DOI 10.5281/zenodo.25705007; version 1.0.1 DOI 10.5281/zenodo.25705279). The scientific content, data, scripts and results are unchanged from version 1.0.
 
 Questions about the provenance notes can be directed to the author via the public repository issue tracker.
